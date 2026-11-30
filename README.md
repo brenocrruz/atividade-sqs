@@ -56,5 +56,8 @@ De forma **síncrona**, o hospital fica "preso" esperando a guia ser gerada, o q
 - **Finalidade:** Auxílio na estruturação do código, esclarecimento de conceitos do SQS (*Visibility Timeout* e Idempotência) e formatação do README.
 - **Como validei:** Testei o código localmente, observando a fila e o comportamento da mensagem inválida durante a execução.
 
+## Vídeo de Demonstração
+- [Assista ao vídeo da execução aqui](COLOQUE_SEU_LINK_AQUI)
+
 ## Evidências
 As capturas de tela estão na pasta `evidencias/`.
