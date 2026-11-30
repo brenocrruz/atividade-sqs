@@ -57,7 +57,7 @@ De forma **síncrona**, o hospital fica "preso" esperando a guia ser gerada, o q
 - **Como validei:** Testei o código localmente, observando a fila e o comportamento da mensagem inválida durante a execução.
 
 ## Vídeo de Demonstração
-- [Assista ao vídeo da execução aqui](COLOQUE_SEU_LINK_AQUI)
+- [Assista ao vídeo da execução aqui](https://youtu.be/qXBwtOolfxo)
 
 ## Evidências
 As capturas de tela estão na pasta `evidencias/`.
